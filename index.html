@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+<!doctype html>
 <html dir="rtl" lang="ar" class="dark" id="dark">
   <head>
     <!-- Essential Meta Tags (must be first) -->
@@ -43,7 +43,6 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin />
-    
 
     <!-- Preload Critical Fonts -->
     <link
@@ -66,7 +65,10 @@
       rel="preload"
       href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
       as="style"
-      onload="this.onload=null;this.rel='stylesheet'"
+      onload="
+        this.onload = null;
+        this.rel = 'stylesheet';
+      "
       crossorigin="anonymous"
     />
     <noscript>
@@ -82,7 +84,10 @@
       rel="preload"
       href="https://fonts.googleapis.com/css2?family=Alexandria:wght@100..900&family=Cairo:wght@200..1000&family=Tajawal:wght@200;300;400;500;700;800;900&display=swap"
       as="style"
-      onload="this.onload=null;this.rel='stylesheet'"
+      onload="
+        this.onload = null;
+        this.rel = 'stylesheet';
+      "
     />
     <noscript>
       <link
@@ -91,13 +96,14 @@
       />
     </noscript>
 
-    
     <!-- Favicon -->
     <link rel="icon" type="image/png" href="./assets/imgs/favicon.png" />
     <!-- Main Stylesheet -->
-    <link rel="stylesheet" crossorigin href="/assets/css/style.css" />
+    <link rel="stylesheet" href="./assets/css/style.css" />
   </head>
-  <body data-bs-spy="scroll" data-bs-target="#navbar-example"
+  <body
+    data-bs-spy="scroll"
+    data-bs-target="#navbar-example"
     class="font-tajawal bg-gradient-to-br from-slate-100 via-slate-50 to-slate-100 dark:from-slate-950 dark:via-slate-900 dark:to-slate-950 text-slate-900 dark:text-white transition-colors duration-300"
   >
     <!-- Skip to Content Link for Accessibility -->
@@ -108,13 +114,13 @@
       تخطي إلى المحتوى الرئيسي
     </a>
 
-    <nav  
+    <nav
       id="header"
       role="navigation"
       aria-label="التنقل الرئيسي"
       class="fixed top-0 left-0 right-0 bg-white/95 dark:bg-slate-950/95 backdrop-blur-md z-50 border-b border-slate-200 dark:border-slate-800 shadow-sm dark:shadow-none"
     >
-      <div  
+      <div
         class="container mx-auto px-4 md:px-8 py-5 flex justify-between items-center"
       >
         <div class="flex items-center gap-3">
@@ -130,8 +136,12 @@
             يوسف تامر
           </div>
         </div>
-        <div  id="navbar-example" class="nav-links flex gap-8 items-center " role="menubar">
-          <a 
+        <div
+          id="navbar-example"
+          class="nav-links flex gap-8 items-center"
+          role="menubar"
+        >
+          <a
             class="text-slate-600 dark:text-slate-300 hover:text-primary transition-colors duration-300 text-lg active"
             href="#hero-section"
             role="menuitem"
@@ -162,7 +172,7 @@
             >التوصيات</a
           >
           <a
-            class="text-slate-600 dark:text-slate-300 hover:text-primary transition-colors duration-300 text-lg "
+            class="text-slate-600 dark:text-slate-300 hover:text-primary transition-colors duration-300 text-lg"
             href="#contact"
             role="menuitem"
             >تواصل</a
@@ -1023,7 +1033,7 @@
               الكل
             </button>
             <button
-              class="portfolio-filter  px-8 py-3 rounded-xl bg-white dark:bg-slate-800 text-slate-600 dark:text-slate-300 font-bold transition-all duration-300 hover:bg-slate-100 dark:hover:bg-slate-700 border border-slate-300 dark:border-slate-700"
+              class="portfolio-filter px-8 py-3 rounded-xl bg-white dark:bg-slate-800 text-slate-600 dark:text-slate-300 font-bold transition-all duration-300 hover:bg-slate-100 dark:hover:bg-slate-700 border border-slate-300 dark:border-slate-700"
               data-filter="web"
               aria-pressed="false"
               type="button"
@@ -3020,7 +3030,7 @@
     <!-- Scroll to Top Button -->
     <button
       id="scroll-to-top"
-      class="  fixed left-8 bottom-8 bg-gradient-to-tr from-primary to-accent hover:from-secondary hover:to-primary text-white w-14 h-14 rounded-full shadow-lg hover:shadow-2xl hover:shadow-primary/50 flex items-center justify-center transition-all duration-300 opacity-0 invisible z-50 hover:scale-110 group"
+      class="fixed left-8 bottom-8 bg-gradient-to-tr from-primary to-accent hover:from-secondary hover:to-primary text-white w-14 h-14 rounded-full shadow-lg hover:shadow-2xl hover:shadow-primary/50 flex items-center justify-center transition-all duration-300 opacity-0 invisible z-50 hover:scale-110 group"
       aria-label="العودة للأعلى"
       type="button"
     >
@@ -3029,7 +3039,7 @@
         aria-hidden="true"
       ></i>
     </button>
-   
+
     <!-- Settings Toggle Button -->
     <button
       id="settings-toggle"
@@ -3189,7 +3199,7 @@
       </div>
     </div>
 
-<script src="./assets/js/bootstrap.bundle.min.js"></script>
+    <script src="./assets/js/bootstrap.bundle.min.js"></script>
     <script src="./assets/js/index.js"></script>
   </body>
 </html>
